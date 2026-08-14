@@ -1,0 +1,57 @@
+.section {
+  position: relative;
+}
+
+.ink {
+  background: var(--ink);
+  color: var(--ivory);
+}
+
+.ivory {
+  background: var(--ivory);
+  color: var(--ink);
+}
+
+.graphite {
+  background: var(--graphite);
+  color: var(--ivory);
+}
+
+/* Слой сигнальной рельсы выровнен по той же сетке 1440, что и контент,
+   поэтому на широких экранах линия не «уезжает» к краю окна. */
+.railLayer {
+  position: absolute;
+  inset: 0;
+  margin-inline: auto;
+  max-width: var(--page-max);
+  pointer-events: none;
+}
+
+.inner {
+  position: relative;
+  max-width: var(--page-max);
+  margin-inline: auto;
+  padding: var(--pad-block, 96px) var(--content-right) var(--pad-block, 96px)
+    var(--content-left);
+}
+
+@media (max-width: 767px) {
+  .inner {
+    padding-block: var(--pad-block-mobile, 56px);
+    padding-left: var(--content-right);
+    padding-right: var(--content-right);
+  }
+
+  /* В мобильном артборде рельса есть только у сцены «путь сообщения» */
+  .railLayer {
+    display: none;
+  }
+
+  .railOnMobile .railLayer {
+    display: block;
+  }
+
+  .railOnMobile .inner {
+    padding-left: var(--content-left);
+  }
+}

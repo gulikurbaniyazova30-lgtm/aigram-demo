@@ -1,0 +1,105 @@
+/* Мono-чипы: единственное разрешённое место для IBM Plex Mono в UI-микрометках. */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  border-radius: 18px;
+  white-space: nowrap;
+}
+
+/* --- Тона (обводка) --- */
+.outlineCyan {
+  color: var(--cyan);
+  border: 1px solid var(--cyan-border);
+}
+
+.outlineCyanOnLight {
+  color: #25a9b5;
+  border: 1px solid rgba(37, 214, 229, 0.5);
+}
+
+.outlineUltramarine {
+  color: var(--ultramarine-light);
+  border: 1px solid var(--ultramarine-border);
+}
+
+.outlineUltramarineOnLight {
+  color: var(--ultramarine-text);
+  border: 1px solid rgba(60, 76, 245, 0.4);
+}
+
+.outlineLimeOnLight {
+  color: var(--lime-text);
+  border: 1px solid rgba(168, 239, 90, 0.7);
+}
+
+.outlineNeutral {
+  color: var(--on-dark-faint);
+  border: 1px solid rgba(244, 240, 231, 0.18);
+}
+
+.outlineNeutralOnLight {
+  color: var(--muted);
+  border: 1px solid var(--border);
+}
+
+/* --- Заливки статусов --- */
+.fillLime {
+  color: var(--lime-text);
+  background: var(--lime-fill);
+}
+
+.fillUltramarine {
+  color: var(--ultramarine-text);
+  background: var(--ultramarine-fill);
+}
+
+.fillCoral {
+  color: var(--coral-text);
+  background: var(--coral-fill);
+}
+
+.fillNeutral {
+  color: var(--muted);
+  background: var(--line-soft);
+}
+
+/* --- Размеры --- */
+.xs {
+  font-size: 9.5px;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+.sm {
+  font-size: 11px;
+  padding: 4px 12px;
+  border-radius: 14px;
+}
+
+.md {
+  font-size: 11px;
+  padding: 5px 12px;
+  border-radius: 16px;
+}
+
+.lg {
+  font-size: 12px;
+  padding: 7px 16px;
+  border-radius: 18px;
+}
+
+@media (max-width: 767px) {
+  .sm,
+  .md {
+    font-size: 10px;
+    padding: 4px 10px;
+    border-radius: 14px;
+  }
+
+  .lg {
+    font-size: 10.5px;
+    padding: 5px 12px;
+    border-radius: 14px;
+  }
+}

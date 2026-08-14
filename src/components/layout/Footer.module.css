@@ -1,0 +1,139 @@
+.footer {
+  background: var(--ink);
+}
+
+.top {
+  max-width: var(--page-max);
+  margin-inline: auto;
+  border-top: 1px solid var(--hairline-dark);
+  padding: 56px var(--content-right) 44px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 40px;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.logo {
+  height: 24px;
+  width: auto;
+}
+
+.tagline {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--on-dark-faint);
+  max-width: 280px;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  font-size: 13.5px;
+  color: rgba(244, 240, 231, 0.65);
+}
+
+.columnLabel {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  color: var(--on-dark-ghost);
+  margin-bottom: 4px;
+}
+
+.column a {
+  transition: color var(--dur-hover) var(--ease-out);
+}
+
+.column a:hover {
+  color: var(--ivory);
+}
+
+.placeholder {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--coral-text);
+}
+
+.bottom {
+  max-width: var(--page-max);
+  margin-inline: auto;
+  padding: 0 var(--content-right) 32px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--on-dark-trace);
+}
+
+.bottom a:hover {
+  color: var(--ivory);
+}
+
+/* --- Мобильный футер --- */
+.mobile {
+  display: none;
+  border-top: 1px solid var(--hairline-dark);
+  padding: 32px 20px 28px;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.mobileHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mobileLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 18px;
+  font-size: 12.5px;
+  color: rgba(244, 240, 231, 0.6);
+}
+
+/* Hit-target ≥44px: увеличиваем зону нажатия, а не кегль */
+.mobileLinks a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.mobileContacts {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--coral-text);
+  line-height: 1.8;
+}
+
+.mobileCopyright {
+  font-size: 11px;
+  color: var(--on-dark-trace);
+}
+
+@media (max-width: 1199px) {
+  .top {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 767px) {
+  .top,
+  .bottom {
+    display: none;
+  }
+
+  .mobile {
+    display: flex;
+  }
+
+  .logo {
+    height: 20px;
+  }
+}

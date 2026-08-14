@@ -1,0 +1,31 @@
+/* Сигнальная нить: приглушённая база + «живой» сигнал, который
+   прочерчивается по мере скролла секции. Ширина 2px как в макете. */
+.rail {
+  position: absolute;
+  left: var(--rail-x);
+  top: var(--rail-top, 0);
+  bottom: var(--rail-bottom, 0);
+  width: 2px;
+}
+
+.base {
+  position: absolute;
+  inset: 0;
+  background: var(--rail-base, var(--rail-dark));
+}
+
+.signal {
+  position: absolute;
+  inset: 0;
+  background: var(--rail-signal, var(--cyan));
+  transform-origin: top center;
+  transition: transform 140ms linear;
+  will-change: transform;
+}
+
+@media (max-width: 767px) {
+  .rail {
+    top: var(--rail-top-mobile, var(--rail-top, 0));
+    bottom: var(--rail-bottom-mobile, var(--rail-bottom, 0));
+  }
+}

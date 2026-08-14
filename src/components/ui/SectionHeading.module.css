@@ -1,0 +1,67 @@
+.heading {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 52px;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+/* Крупный вариант — CRM / Xavfsizlik / Sohalar (56px) и Oʻzbekiston (58px) */
+.lg .title {
+  font-size: 56px;
+  line-height: 1.02;
+}
+
+.xl .title {
+  font-size: 58px;
+  line-height: 1.02;
+}
+
+.lead {
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+.onDark .lead {
+  color: var(--on-dark-dim);
+}
+
+.onLight .lead {
+  color: var(--muted);
+}
+
+@media (max-width: 1199px) {
+  .title {
+    font-size: clamp(34px, 4.4vw, 52px);
+  }
+
+  .lg .title,
+  .xl .title {
+    font-size: clamp(34px, 4.8vw, 58px);
+  }
+}
+
+@media (max-width: 767px) {
+  .heading {
+    gap: 14px;
+  }
+
+  .title,
+  .lg .title,
+  .xl .title {
+    font-size: 29px;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+  }
+
+  .lead {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}

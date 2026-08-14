@@ -1,0 +1,42 @@
+.switcher {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--on-dark-faint);
+}
+
+.option {
+  transition: color var(--dur-hover) var(--ease-out);
+  padding: 6px 2px;
+}
+
+.option:hover {
+  color: var(--ivory);
+}
+
+.active {
+  color: var(--ivory);
+}
+
+.divider {
+  padding: 0 4px;
+}
+
+@media (max-width: 767px) {
+  .switcher {
+    font-size: 11px;
+  }
+
+  .divider {
+    padding: 0 1px;
+  }
+
+  /* Hit-target ≥44px без изменения видимого размера */
+  .option {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 4px;
+  }
+}

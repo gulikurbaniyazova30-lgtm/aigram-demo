@@ -1,0 +1,65 @@
+/* Микро-метки системы. Только IBM Plex Mono, только здесь. */
+.mono {
+  font-family: var(--font-mono);
+  display: block;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.label {
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+}
+
+.note {
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+}
+
+.caption {
+  font-size: 10px;
+  letter-spacing: 0.14em;
+}
+
+.sample {
+  display: inline-block;
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  color: var(--coral-text);
+  border: 1px solid var(--coral-border);
+  border-radius: 4px;
+  padding: 3px 8px;
+  white-space: nowrap;
+}
+
+.sampleOnDark {
+  color: var(--coral);
+}
+
+@media (max-width: 767px) {
+  .eyebrow {
+    font-size: 10px;
+    letter-spacing: 0.18em;
+  }
+
+  .label,
+  .note {
+    font-size: 9.5px;
+    letter-spacing: 0.14em;
+  }
+
+  .caption {
+    font-size: 9px;
+    letter-spacing: 0.12em;
+  }
+
+  .sample {
+    font-size: 7.5px;
+    padding: 2px 6px;
+    border-radius: 3px;
+  }
+}

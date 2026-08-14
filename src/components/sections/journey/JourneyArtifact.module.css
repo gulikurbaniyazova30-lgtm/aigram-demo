@@ -1,0 +1,256 @@
+/* Артефакты этапов: сообщение → чипы → таблица → каталог → guardrails → карточка → действие */
+
+.bubble {
+  background: var(--panel);
+  border: 1px solid rgba(37, 214, 229, 0.4);
+  border-radius: 16px 16px 16px 5px;
+  padding: 16px 20px;
+  font-size: 15px;
+  line-height: 1.55;
+  max-width: 440px;
+}
+
+.bubbleMeta {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--cyan);
+  margin-top: 8px;
+}
+
+.chips {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.table {
+  background: var(--panel-deep);
+  border: 1px solid rgba(60, 76, 245, 0.4);
+  border-radius: 12px;
+  padding: 18px 22px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px 28px;
+  font-size: 14px;
+  max-width: 380px;
+}
+
+.tableLabel {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ultramarine-light);
+}
+
+.catalog {
+  background: var(--panel-deep);
+  border: 1px solid rgba(60, 76, 245, 0.4);
+  border-radius: 12px;
+  padding: 8px 22px;
+  width: 440px;
+  max-width: 100%;
+}
+
+.catalogRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 11px 0;
+  font-size: 14px;
+  border-bottom: 1px solid var(--hairline-dark);
+}
+
+.catalogRow:last-child {
+  border-bottom: none;
+}
+
+.catalogStatus {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--lime);
+}
+
+.source {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--on-dark-ghost);
+}
+
+.checks {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 14.5px;
+  color: rgba(244, 240, 231, 0.85);
+}
+
+.check span {
+  color: var(--lime);
+  margin-right: 10px;
+}
+
+.badge {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: var(--ink);
+  background: var(--lime);
+  border-radius: 16px;
+  padding: 6px 16px;
+  width: fit-content;
+}
+
+.card {
+  background: var(--ivory);
+  color: var(--ink);
+  border-radius: 14px;
+  padding: 20px 24px;
+  max-width: 420px;
+  box-shadow: 0 16px 48px rgba(244, 240, 231, 0.08);
+}
+
+.cardHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.cardName {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 17px;
+}
+
+.cardChannel {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  color: var(--ultramarine-text);
+  background: var(--ultramarine-tint);
+  border-radius: 12px;
+  padding: 4px 10px;
+}
+
+.cardBody {
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+.cardBody strong {
+  color: var(--ink);
+}
+
+.cardSummary {
+  font-size: 12.5px;
+  line-height: 1.55;
+  background: var(--white);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-top: 10px;
+  color: var(--ink);
+}
+
+.summaryLabel {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  color: var(--ultramarine);
+}
+
+.action {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.actionPill {
+  font-size: 14px;
+  color: var(--ink);
+  background: var(--coral);
+  border-radius: 18px;
+  padding: 9px 18px;
+  font-weight: 600;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+/* --- Мобильные варианты (артборд 390) --- */
+.mobile .bubble {
+  border-radius: 12px 12px 12px 4px;
+  padding: 12px 14px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.mobile .table {
+  border-radius: 10px;
+  padding: 12px 16px;
+  gap: 6px 20px;
+  font-size: 12.5px;
+}
+
+.mobile .tableLabel {
+  font-size: 10px;
+}
+
+.mobile .catalog {
+  border-radius: 10px;
+  padding: 4px 16px;
+  font-size: 12.5px;
+  width: 100%;
+}
+
+.mobile .catalogRow {
+  padding: 9px 0;
+  font-size: 12.5px;
+}
+
+.mobile .catalogStatus {
+  font-size: 10px;
+}
+
+.mobile .badge {
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  border-radius: 14px;
+  padding: 6px 14px;
+}
+
+.mobile .card {
+  border-radius: 12px;
+  padding: 14px 16px;
+  box-shadow: none;
+}
+
+.mobile .cardName {
+  font-size: 14.5px;
+}
+
+.mobile .cardChannel {
+  font-size: 8.5px;
+  border-radius: 10px;
+  padding: 3px 8px;
+}
+
+.mobile .cardBody {
+  font-size: 12px;
+  line-height: 1.6;
+  margin-top: 6px;
+}
+
+.mobile .actionPill {
+  font-size: 12.5px;
+  border-radius: 14px;
+  padding: 8px 14px;
+}
+
+.mobile .stack {
+  gap: 10px;
+}

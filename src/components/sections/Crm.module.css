@@ -1,0 +1,497 @@
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 40px;
+}
+
+.window {
+  background: var(--shell);
+  color: var(--ink);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow-window);
+}
+
+/* --- Тулбар --- */
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.brandMark {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brandLogo {
+  height: 16px;
+  width: auto;
+}
+
+.brandName {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 13.5px;
+}
+
+.search {
+  background: var(--ivory);
+  border-radius: 18px;
+  padding: 7px 16px;
+  font-size: 12px;
+  color: var(--muted-soft);
+  width: 240px;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.filter {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 4px 12px;
+}
+
+.filterActive {
+  color: var(--ultramarine-text);
+  background: var(--ultramarine-tint);
+  border-color: transparent;
+}
+
+.avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--ultramarine);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --- Рабочая область --- */
+.grid {
+  display: grid;
+  grid-template-columns: 170px 285px 1fr 300px;
+  min-height: 430px;
+}
+
+.nav {
+  border-right: 1px solid var(--line);
+  padding: 16px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 13px;
+}
+
+.navItem {
+  padding: 9px 20px;
+  color: var(--muted);
+}
+
+.navItemActive {
+  background: rgba(60, 76, 245, 0.08);
+  border-right: 2px solid var(--ultramarine);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.leads {
+  border-right: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.lead {
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.leadActive {
+  background: var(--white);
+  border-left: 2px solid var(--ultramarine);
+}
+
+.leadHead {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.leadTime {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--muted-soft);
+}
+
+.leadPreview {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+
+.leadStatus {
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+  margin-top: 5px;
+}
+
+/* --- Карточка клиента --- */
+.detail {
+  border-right: 1px solid var(--line);
+  padding: 18px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.detailHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.detailName {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 17px;
+}
+
+.detailTags {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+
+.detailTag {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--muted);
+  background: var(--line-soft);
+  border-radius: 10px;
+  padding: 3px 9px;
+}
+
+.channel {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  color: var(--ultramarine-text);
+  background: var(--ultramarine-tint);
+  border-radius: 12px;
+  padding: 4px 10px;
+  white-space: nowrap;
+}
+
+.thread {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--white);
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.threadClient {
+  color: var(--muted);
+}
+
+.threadAi {
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+  color: var(--ultramarine);
+  margin-left: 6px;
+}
+
+.threadMeta {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--muted-soft);
+  border-top: 1px solid var(--line-soft);
+  padding-top: 8px;
+}
+
+.summary {
+  font-size: 12.5px;
+  line-height: 1.55;
+  background: var(--ultramarine-fill-soft);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.summaryLabel {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  color: var(--ultramarine);
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.actionStop,
+.actionTake {
+  flex: 1;
+  font-weight: 600;
+  font-size: 12.5px;
+  border-radius: 20px;
+  padding: 9px;
+  text-align: center;
+  transition: background-color var(--dur-hover) var(--ease-out), opacity var(--dur-hover) var(--ease-out);
+}
+
+.actionStop {
+  border: 1px solid rgba(255, 112, 77, 0.6);
+  color: var(--coral-text);
+}
+
+.actionStop:hover {
+  background: rgba(255, 112, 77, 0.07);
+}
+
+.actionTake {
+  background: var(--ink);
+  color: var(--ivory);
+}
+
+.actionTake:hover {
+  opacity: 0.88;
+}
+
+/* --- Правая колонка --- */
+.panel {
+  padding: 18px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background: var(--white);
+}
+
+.panelLabel {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: var(--muted-soft);
+}
+
+.panelDivider {
+  border-top: 1px solid var(--line-soft);
+  padding-top: 12px;
+}
+
+.panelFields {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px 14px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.panelFieldLabel {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--muted-soft);
+}
+
+.toneInk {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.toneCoral {
+  color: var(--coral-text);
+  font-weight: 600;
+}
+
+.funnel {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+}
+
+.funnelRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.funnelBar {
+  height: 6px;
+  border-radius: 3px;
+  transform-origin: right center;
+}
+
+.chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 5px;
+  height: 44px;
+}
+
+.chartBar {
+  flex: 1;
+  border-radius: 3px 3px 0 0;
+  transform-origin: bottom center;
+}
+
+.chartNote {
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+  color: var(--muted-soft);
+}
+
+/* --- Мобильное окно --- */
+.mobileWindow {
+  background: var(--shell);
+  color: var(--ink);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 20px 56px rgba(0, 0, 0, 0.35);
+}
+
+.mobileToolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 11px 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.mobileTabs {
+  display: flex;
+  gap: 5px;
+}
+
+.mobileTab {
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 3px 8px;
+}
+
+.mobileTabActive {
+  color: var(--ultramarine-text);
+  background: var(--ultramarine-tint);
+  border-color: transparent;
+}
+
+.mobileLead {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.mobileCard {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.mobileFields {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 14px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.mobileFieldLabel {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  color: var(--muted-soft);
+}
+
+.mobileSummary {
+  font-size: 11.5px;
+  line-height: 1.5;
+  background: var(--ultramarine-fill-soft);
+  border-radius: 8px;
+  padding: 9px 11px;
+}
+
+.mobileActions {
+  display: flex;
+  gap: 8px;
+}
+
+.mobileActions > * {
+  flex: 1;
+  font-size: 11.5px;
+  border-radius: 16px;
+  padding: 9px;
+}
+
+.mobileFunnel {
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mobileFunnelRows {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+  margin-right: 14px;
+  font-size: 10.5px;
+}
+
+@media (max-width: 1199px) {
+  /* Широкая сцена продукта не сжимается — скроллится внутри своего контейнера */
+  .windowScroll {
+    overflow-x: auto;
+  }
+
+  .window {
+    min-width: 1040px;
+  }
+
+  .head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .body {
+    gap: 22px;
+  }
+}

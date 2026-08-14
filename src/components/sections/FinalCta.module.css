@@ -1,0 +1,135 @@
+.final {
+  position: relative;
+  background: var(--ink);
+  border-top: 1px solid rgba(244, 240, 231, 0.06);
+}
+
+.inner {
+  max-width: var(--page-max);
+  margin-inline: auto;
+  padding: 110px var(--content-right) 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 44px;
+}
+
+/* --- Трансформация: сообщение → линия AI Gram → карточка CRM --- */
+.transform {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.message {
+  background: var(--panel);
+  border: 1px solid var(--cyan);
+  border-radius: 16px 16px 16px 4px;
+  padding: 14px 18px;
+  font-size: 14px;
+  max-width: 280px;
+  line-height: 1.5;
+}
+
+.messageMeta {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--cyan);
+  margin-top: 6px;
+}
+
+.bridge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.bridgeLine {
+  width: 120px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--cyan), var(--ultramarine), var(--lime));
+  transform-origin: left center;
+}
+
+.bridgeLabel {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.14em;
+  color: var(--on-dark-ghost);
+}
+
+.card {
+  background: var(--ivory);
+  color: var(--ink);
+  border-radius: 14px;
+  padding: 18px 22px;
+  max-width: 320px;
+}
+
+.cardHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.cardName {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.cardBadge {
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+  color: var(--lime-text);
+  background: rgba(168, 239, 90, 0.3);
+  border-radius: 10px;
+  padding: 3px 9px;
+  white-space: nowrap;
+}
+
+.cardBody {
+  font-size: 12.5px;
+  color: var(--muted);
+  line-height: 1.7;
+  margin-top: 8px;
+}
+
+.cardStage {
+  color: var(--coral-text);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  text-align: center;
+  max-width: 900px;
+  margin: 0;
+}
+
+@media (max-width: 1199px) {
+  .title {
+    font-size: clamp(30px, 4.6vw, 56px);
+  }
+}
+
+@media (max-width: 767px) {
+  .inner {
+    padding: 56px 20px 48px;
+    gap: 22px;
+  }
+
+  .transform {
+    display: none;
+  }
+
+  .title {
+    font-size: 28px;
+    line-height: 1.15;
+  }
+}

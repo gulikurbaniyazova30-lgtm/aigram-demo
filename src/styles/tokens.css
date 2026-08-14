@@ -1,0 +1,106 @@
+/*
+ * AI Gram design tokens.
+ * Источник: design_handoff_aigram_homepage/README.md + инлайн-стили референса.
+ * Цвета здесь — система состояний сигнала, а не декор:
+ * cyan = входящее сообщение, ultramarine = AI-обработка,
+ * lime = проверено, coral = действие / передача менеджеру.
+ */
+
+:root {
+  /* --- Основа --- */
+  --ink: #080b12;
+  --graphite: #191d26;
+  --ivory: #f4f0e7;
+
+  /* --- Состояния сигнала --- */
+  --cyan: #25d6e5;
+  --ultramarine: #3c4cf5;
+  --ultramarine-light: #8fa0ff; /* ultramarine-текст на тёмном */
+  --ultramarine-text: #2563eb; /* ultramarine-текст на светлом */
+  --lime: #a8ef5a;
+  --lime-text: #5c8a1e; /* lime-текст на светлом */
+  --coral: #ff704d;
+  --coral-text: #d14a24; /* coral-текст на светлом */
+
+  /* --- Панели на тёмном --- */
+  --panel: #0e1420;
+  --panel-deep: #0c1020;
+  --panel-raised: #151b28;
+
+  /* --- Светлые нейтрали --- */
+  --white: #ffffff;
+  --shell: #fbf9f3;
+  --line-soft: #f2ede0;
+  --line: #eee9dc;
+  --border: #e3ded0;
+  --border-strong: #ddd7c6;
+
+  /* --- Текст --- */
+  --muted: #5d5f58; /* вторичный на светлом */
+  --muted-soft: #a8a394; /* подписи на светлом */
+  --on-dark: rgba(244, 240, 231, 0.68); /* основной вторичный на тёмном */
+  --on-dark-strong: rgba(244, 240, 231, 0.72);
+  --on-dark-dim: rgba(244, 240, 231, 0.62);
+  --on-dark-faint: rgba(244, 240, 231, 0.55);
+  --on-dark-ghost: rgba(244, 240, 231, 0.4);
+  --on-dark-trace: rgba(244, 240, 231, 0.35);
+  --hairline-dark: rgba(244, 240, 231, 0.08);
+  --rail-dark: rgba(244, 240, 231, 0.1);
+  --rail-light: rgba(8, 11, 18, 0.14);
+  --outline-dark: rgba(244, 240, 231, 0.28);
+
+  /* --- Полупрозрачные заливки состояний --- */
+  --lime-fill: rgba(168, 239, 90, 0.25);
+  --ultramarine-fill: rgba(60, 76, 245, 0.12);
+  --ultramarine-fill-soft: rgba(60, 76, 245, 0.06);
+  --ultramarine-tint: rgba(60, 76, 245, 0.1);
+  --coral-fill: rgba(255, 112, 77, 0.16);
+  --cyan-border: rgba(37, 214, 229, 0.45);
+  --ultramarine-border: rgba(60, 76, 245, 0.55);
+  --coral-border: rgba(255, 112, 77, 0.5);
+
+  /* --- Типографика --- */
+  --font-display: 'Space Grotesk Variable', 'Space Grotesk', sans-serif;
+  --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  /* --- Радиусы --- */
+  --r-pill: 28px;
+  --r-window: 16px;
+  --r-card: 14px;
+  --r-chip: 18px;
+
+  /* --- Тени --- */
+  --shadow-card: 0 16px 48px rgba(8, 11, 18, 0.08);
+  --shadow-card-soft: 0 8px 28px rgba(8, 11, 18, 0.05);
+  --shadow-window: 0 32px 80px rgba(0, 0, 0, 0.4);
+  --shadow-hero: 0 12px 48px rgba(37, 214, 229, 0.14);
+
+  /* --- Геометрия страницы (сигнальная рельса + сетка) --- */
+  --page-max: 1440px;
+  --rail-x: 96px;
+  --content-left: 200px;
+  --content-right: 64px;
+
+  /* --- Motion --- */
+  --ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur-hover: 180ms;
+}
+
+/* Планшет: та же десктопная структура, ужатая рельса */
+@media (max-width: 1199px) {
+  :root {
+    --rail-x: 56px;
+    --content-left: 112px;
+    --content-right: 40px;
+  }
+}
+
+/* Мобайл 390: рельса на x=26px, паддинг 20px */
+@media (max-width: 767px) {
+  :root {
+    --rail-x: 26px;
+    --content-left: 44px;
+    --content-right: 20px;
+  }
+}

@@ -1,0 +1,225 @@
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+}
+
+.panels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.panel {
+  background: var(--panel);
+  border-radius: 16px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.panelLabel {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+}
+
+/* --- Уровни автономности --- */
+.level {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--rail-dark);
+}
+
+.levelActive {
+  background: var(--ultramarine-fill);
+  border-color: var(--ultramarine);
+}
+
+.levelDot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid rgba(244, 240, 231, 0.3);
+  flex-shrink: 0;
+}
+
+.levelActive .levelDot {
+  background: var(--ultramarine);
+  border: 3px solid var(--panel);
+  outline: 2px solid var(--ultramarine);
+}
+
+.levelTitle {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.levelText {
+  font-size: 13px;
+  color: var(--on-dark-faint);
+}
+
+.levelActive .levelText {
+  color: rgba(244, 240, 231, 0.65);
+}
+
+.stopRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid var(--hairline-dark);
+  padding-top: 16px;
+  font-size: 14.5px;
+}
+
+.stopButton {
+  border: 1px solid var(--coral);
+  color: var(--coral);
+  font-weight: 600;
+  font-size: 13px;
+  border-radius: 20px;
+  padding: 9px 20px;
+  white-space: nowrap;
+  transition: background-color var(--dur-hover) var(--ease-out);
+}
+
+.stopButton:hover {
+  background: rgba(255, 112, 77, 0.08);
+}
+
+/* --- Цепочка проверки --- */
+.chainPanel {
+  gap: 0;
+}
+
+.chainLabel {
+  padding-bottom: 16px;
+}
+
+.chainRow {
+  display: flex;
+  gap: 14px;
+  padding: 10px 0;
+}
+
+.chainDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.chainText {
+  font-size: 14.5px;
+  line-height: 1.5;
+}
+
+.allowed {
+  color: var(--lime);
+}
+
+.denied {
+  color: var(--coral);
+  text-decoration: line-through;
+}
+
+.log {
+  margin-top: auto;
+  border-top: 1px solid var(--hairline-dark);
+  padding-top: 14px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 2;
+  color: rgba(244, 240, 231, 0.5);
+}
+
+/* --- Мобильные панели --- */
+.mobileLevel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--rail-dark);
+  font-size: 13px;
+}
+
+.mobileLevelDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid rgba(244, 240, 231, 0.3);
+  flex-shrink: 0;
+}
+
+.mobileLevelActive {
+  background: var(--ultramarine-fill);
+  border-color: var(--ultramarine);
+}
+
+.mobileLevelActive .mobileLevelDot {
+  background: var(--ultramarine);
+  border: none;
+}
+
+.mobileChain {
+  font-size: 13px;
+  line-height: 1.7;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mobileLog {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: rgba(244, 240, 231, 0.45);
+  border-top: 1px solid var(--hairline-dark);
+  padding-top: 10px;
+  line-height: 1.9;
+}
+
+@media (max-width: 1023px) {
+  .panels {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .body {
+    gap: 20px;
+  }
+
+  .panels {
+    gap: 20px;
+  }
+
+  .panel {
+    border-radius: 14px;
+    padding: 18px;
+    gap: 10px;
+  }
+
+  .panelLabel {
+    font-size: 9.5px;
+    letter-spacing: 0.14em;
+  }
+
+  .stopRow {
+    font-size: 12.5px;
+    padding-top: 12px;
+  }
+
+  .stopButton {
+    font-size: 11.5px;
+    border-radius: 16px;
+    padding: 7px 14px;
+  }
+}

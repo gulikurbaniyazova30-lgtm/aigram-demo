@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>AI Gram — артборды 1440 / 390</title>
+    <!--
+      Дев-стенд для сверки с дизайн-референсом: два iframe фиксированной ширины,
+      как артборды 2a и 2b в design_handoff_aigram_homepage.
+      Открывать в dev-режиме: http://localhost:5173/dev/preview.html
+      В прод-сборку не попадает (вне public/ и не является точкой входа).
+    -->
+    <style>
+      body { margin: 0; background: #e7e5df; font-family: 'IBM Plex Mono', monospace; }
+      .row { display: flex; gap: 48px; padding: 32px; align-items: flex-start; width: max-content; }
+      .frame { display: flex; flex-direction: column; gap: 10px; }
+      iframe { border: 0; background: #080b12; box-shadow: 0 24px 64px rgba(8, 11, 18, 0.25); }
+      .d { width: 1440px; }
+      .m { width: 390px; }
+      label { font-size: 11px; color: #8b8677; letter-spacing: 0.16em; text-transform: uppercase; }
+    </style>
+  </head>
+  <body>
+    <div class="row">
+      <div class="frame">
+        <label>Desktop 1440</label>
+        <iframe class="d" id="d" src="/uz?nomotion" height="4000"></iframe>
+      </div>
+      <div class="frame">
+        <label>Mobile 390</label>
+        <iframe class="m" id="m" src="/uz?nomotion" height="4000"></iframe>
+      </div>
+    </div>
+    <script>
+      // Подгоняем высоту iframe под содержимое, чтобы страница была видна целиком.
+      function fit() {
+        for (const id of ['d', 'm']) {
+          const frame = document.getElementById(id)
+          try {
+            const doc = frame.contentDocument
+            if (doc) frame.height = doc.documentElement.scrollHeight
+          } catch (error) {
+            /* другой origin — оставляем как есть */
+          }
+        }
+      }
+      window.addEventListener('load', () => setTimeout(fit, 800))
+      setInterval(fit, 2000)
+    </script>
+  </body>
+</html>

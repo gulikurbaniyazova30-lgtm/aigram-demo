@@ -1,0 +1,309 @@
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.window {
+  background: var(--white);
+  border-radius: 16px;
+  box-shadow: 0 24px 64px rgba(8, 11, 18, 0.1);
+  overflow: hidden;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 24px;
+  border-bottom: 1px solid var(--line);
+}
+
+.toolbarLeft {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.product {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.productLogo {
+  height: 18px;
+  width: auto;
+}
+
+.productLabel {
+  font-size: 13px;
+  color: var(--muted-soft);
+}
+
+.tabs {
+  display: flex;
+  gap: 16px;
+  font-size: 13px;
+  color: var(--muted-soft);
+}
+
+.tabActive {
+  color: var(--ink);
+  border-bottom: 2px solid var(--ultramarine);
+  padding-bottom: 2px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+}
+
+.thread {
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border-right: 1px solid var(--line);
+}
+
+.client,
+.ai {
+  padding: 13px 17px;
+  font-size: 14.5px;
+  line-height: 1.55;
+}
+
+.client {
+  align-self: flex-start;
+  max-width: 420px;
+  background: var(--ivory);
+  border-radius: 14px 14px 14px 4px;
+}
+
+.ai {
+  align-self: flex-end;
+  max-width: 440px;
+  background: rgba(60, 76, 245, 0.07);
+  border: 1px solid rgba(60, 76, 245, 0.18);
+  border-radius: 14px 14px 4px 14px;
+  line-height: 1.6;
+}
+
+.tags {
+  display: flex;
+  gap: 8px;
+  margin-top: 9px;
+}
+
+.tag {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+}
+
+.card {
+  padding: 24px;
+  background: var(--shell);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cardLabel {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: var(--muted-soft);
+}
+
+.cardName {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 19px;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 7px 16px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.fieldLabel {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--muted-soft);
+}
+
+.fieldAccent {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.fieldStage {
+  color: var(--coral-text);
+  font-weight: 600;
+}
+
+.summary {
+  font-size: 12.5px;
+  line-height: 1.55;
+  background: var(--white);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.summaryLabel {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  color: var(--ultramarine);
+}
+
+.next {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--white);
+  border-radius: 10px;
+  padding: 11px 14px;
+  font-size: 12.5px;
+}
+
+.nextValue {
+  color: var(--coral-text);
+  font-weight: 600;
+}
+
+.handoff {
+  border: 1px solid var(--coral-border);
+  color: var(--coral-text);
+  font-weight: 600;
+  font-size: 13px;
+  border-radius: 22px;
+  padding: 10px;
+  text-align: center;
+  width: 100%;
+  transition: background-color var(--dur-hover) var(--ease-out);
+}
+
+.handoff:hover {
+  background: rgba(255, 112, 77, 0.06);
+}
+
+@media (max-width: 1199px) {
+  .layout {
+    grid-template-columns: 1fr 300px;
+  }
+
+  .thread {
+    padding: 22px 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .body {
+    gap: 22px;
+  }
+
+  .window {
+    border-radius: 14px;
+    box-shadow: 0 14px 44px rgba(8, 11, 18, 0.09);
+  }
+
+  .toolbar {
+    padding: 11px 16px;
+  }
+
+  .toolbarLeft {
+    gap: 12px;
+  }
+
+  .productLogo {
+    height: 14px;
+  }
+
+  .productLabel {
+    font-size: 11px;
+  }
+
+  .tabs {
+    display: none;
+  }
+
+  .layout {
+    display: block;
+  }
+
+  .thread {
+    padding: 18px 16px;
+    gap: 11px;
+    border-right: none;
+  }
+
+  .client,
+  .ai {
+    padding: 11px 14px;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .client {
+    max-width: 85%;
+    border-radius: 12px 12px 12px 3px;
+  }
+
+  .ai {
+    max-width: 88%;
+    border-radius: 12px 12px 3px 12px;
+    line-height: 1.55;
+  }
+
+  .tags {
+    gap: 6px;
+    margin-top: 7px;
+  }
+
+  .tag {
+    font-size: 8.5px;
+  }
+
+  .card {
+    padding: 16px;
+    gap: 10px;
+    border-top: 1px solid var(--line);
+  }
+
+  .cardLabel {
+    font-size: 9px;
+    letter-spacing: 0.12em;
+  }
+
+  .cardName {
+    font-size: 14.5px;
+  }
+
+  .cardHeadMobile {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12.5px;
+  }
+
+  .mobileLines {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.7;
+  }
+
+  .summary {
+    font-size: 11.5px;
+    border-radius: 8px;
+    padding: 9px 11px;
+  }
+
+  .summaryLabel {
+    font-size: 8.5px;
+  }
+}

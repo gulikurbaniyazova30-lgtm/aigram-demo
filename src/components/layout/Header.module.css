@@ -1,0 +1,164 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--ink);
+  border-bottom: 1px solid var(--hairline-dark);
+}
+
+.inner {
+  max-width: var(--page-max);
+  margin-inline: auto;
+  height: 84px;
+  padding-inline: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.logoLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.logo {
+  height: 28px;
+  width: auto;
+}
+
+.nav {
+  display: flex;
+  gap: 32px;
+  font-size: 14.5px;
+  color: var(--on-dark-strong);
+}
+
+.nav a {
+  transition: color var(--dur-hover) var(--ease-out);
+}
+
+.nav a:hover {
+  color: var(--ivory);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.loginLink {
+  font-size: 14.5px;
+  color: var(--on-dark-strong);
+  transition: color var(--dur-hover) var(--ease-out);
+}
+
+.loginLink:hover {
+  color: var(--ivory);
+}
+
+.burger {
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  width: 44px;
+  height: 44px;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.burger span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: var(--ivory);
+  transition: transform var(--dur-hover) var(--ease-out), opacity var(--dur-hover) var(--ease-out);
+}
+
+.burger span:last-child {
+  width: 14px;
+}
+
+.burgerOpen span:nth-child(1) {
+  transform: translateY(6px) rotate(45deg);
+}
+
+.burgerOpen span:nth-child(2) {
+  opacity: 0;
+}
+
+.burgerOpen span:nth-child(3) {
+  width: 20px;
+  transform: translateY(-6px) rotate(-45deg);
+}
+
+/* --- Мобильное меню --- */
+.menu {
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px 20px 24px;
+  border-top: 1px solid var(--hairline-dark);
+}
+
+.menuOpen {
+  display: flex;
+}
+
+.menu a {
+  font-size: 16px;
+  padding: 14px 0;
+  color: var(--on-dark-strong);
+  border-bottom: 1px solid rgba(244, 240, 231, 0.06);
+}
+
+.menuCta {
+  margin-top: 16px;
+}
+
+@media (max-width: 1199px) {
+  .inner {
+    padding-inline: 40px;
+  }
+
+  .nav {
+    gap: 22px;
+    font-size: 13.5px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .menu,
+  .menuOpen {
+    display: none;
+  }
+}
+
+@media (max-width: 1023px) {
+  .nav,
+  .loginLink,
+  .headerCta {
+    display: none;
+  }
+
+  .burger {
+    display: flex;
+  }
+}
+
+@media (max-width: 767px) {
+  .inner {
+    height: 60px;
+    padding-inline: 20px;
+  }
+
+  .logo {
+    height: 22px;
+  }
+
+  .actions {
+    gap: 16px;
+  }
+}
